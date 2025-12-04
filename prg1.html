@@ -1,0 +1,80 @@
+<html>
+    <head>
+        <title>
+                Student Management System
+        </title>
+        <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ccc, #9face6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .head {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            width: 400px;
+        }
+        .head h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        input[type="text"], input[type="email"], input[type="tel"], button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background-color: #4cafa7;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+    </head>
+    <body>
+        <div class="head">
+        <h2>Student Management System</h2>
+        <form>
+            <div>
+            <input type="text" name="student_name" placeholder="Student Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="mobile" placeholder="Mobile Number" required>
+            </div>
+            
+            <div>
+               <select name="Course">
+               <option>Course1</option>
+               <option>Course2</option>
+               <option>Course3</option>
+               </select>
+            </div><br>
+            <div>
+                 
+                <label for="gender">Select your gender</label><br>
+                <label>
+                    <input type="radio" name="gender" value="male" required> Male<br>
+                </label>
+                <label>
+                    <input type="radio" name="gender" value="female" required> Female<br>
+                </label>
+                <label>
+                    <input type="radio" name="gender" value="other" required> Other<br>
+                </label>
+                
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+        
+    </div>
+     
+    </body>
+</html>
